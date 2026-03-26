@@ -1,0 +1,50 @@
+git add .
+git commit -m file.txt
+git commit -m "first commit"
+git add .
+git commit -m index.html
+git commit -m "initial commit"
+git add index.html
+git add file.txt
+git commit -m "first commit"
+git add indext.html
+git add index.html
+git status
+git add .
+git commit -m file.txt
+git push
+git push -u origin main
+git branch -M main
+git push -u origin main
+git remote add origin https://github.com/arsha-28/Sample-Learning-Nms.git
+git add .
+git commit -m file.txt
+git add file.txt
+git commit -m file.txt
+git status
+git add file.txt
+git status
+git add index.html
+git remote add origin https://github.com/arsha-28/Sample-Learning-Nms.git
+git pull
+git add file.txt
+git commit -m file.txt
+git add file
+git add file.txt
+git commit -m file.txt
+git add index.html
+git log
+git remote add origin https://github.com/arsha-28/Sample-Learning-Nms.git
+get remote -v
+git remote -v
+git remote remove origin
+git remote add origin https://github.com/arsha-28/Sample1.git
+git push -u origin main
+git status
+cd "C:\Users\arsha\Nmsworkspace\Nmsworkspace\index.html"
+git add file.txt
+git remote add origin https://github.com/arsha-28/Sample1.git
+git remote set-url origin https://github.com/arsha-28/Sample1.git
+git branch -M main
+git push -u origin main
+doskey /history > history.txt

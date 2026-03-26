@@ -1,0 +1,6 @@
+Types of branch
+Main branch
+Hotfix branch
+Release branch
+Develop branch
+feature
